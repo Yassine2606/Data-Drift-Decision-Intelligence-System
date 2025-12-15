@@ -225,16 +225,3 @@ python -c "from src.drift.drift_detection import DriftDetector; print('✓ OK')"
 # Run a single notebook
 jupyter nbconvert --to notebook --execute notebooks/01_eda.ipynb
 ```
-
-## License
-
-See [LICENSE](LICENSE) file.
-
-## Author
-
-**Farfa**  
-Data Science & ML Engineering Portfolio Project
-
----
-
-**Getting Started**: Run `jupyter notebook notebooks/01_eda.ipynb` and execute notebooks 01-05 sequentially. Final output: `reports/drift_report.md`
